@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Natalia — Manhattan, New York City | Lookbook, Rates &amp; Reservations</title>
+  <meta name="description" content="Official portfolio and private concierge for Natalia in Manhattan, New York City. Verified lookbook, physical dossier, companionship rates starting at $1,000/hr, and Web3Forms confidential booking." />
+
+  <!-- Google Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=1.0" />
+</head>
+<body>
+
+  <!-- Floating Success Toast Notification -->
+  <div id="toast-success" class="toast-success-badge" role="alert" aria-live="assertive">
+    <span class="toast-icon" aria-hidden="true">✓</span>
+    <span>Reservation Request Transmitted Successfully!</span>
+  </div>
+
+  <!-- 01. 18+ Age & Discretion Gate Modal -->
+  <div id="age-gate" class="age-gate" aria-modal="true" role="dialog" aria-labelledby="age-gate-title">
+    <div class="age-gate-card">
+      <div class="age-gate-crest">N</div>
+      <span class="eyebrow">Manhattan, New York City • Adults 18+ Only</span>
+      <h2 id="age-gate-title">Natalia <em>NYC</em></h2>
+      <div class="age-gate-divider"></div>
+      <p>
+        Welcome to the private portfolio, verified lookbook, and confidential concierge of <strong>Natalia</strong> in Manhattan, New York City.
+        Entry is strictly intended for consenting adults (18 years of age or older).
+      </p>
+      <div class="age-gate-actions">
+        <button id="enter-site-btn" class="btn btn-rose">I Am 18+ — Enter Portfolio</button>
+        <a href="https://www.google.com" class="btn btn-ghost-light">Exit Site</a>
+      </div>
+      <div class="age-gate-seals">
+        <span>Photos Accurate</span>
+        <span class="dot">•</span>
+        <span>Manhattan Incall &amp; Outcall</span>
+        <span class="dot">•</span>
+        <span>Private Discretion</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 02. Top Concierge Status Bar -->
+  <aside class="top-concierge-bar" aria-label="Concierge Status">
+    <div class="container top-bar-content">
+      <div class="location-indicator">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Base: <strong>New York City, Manhattan • 5-Star Hotel Outcalls &amp; Private Incalls</strong></span>
+      </div>
+      <div class="top-bar-links">
+        <a href="#dossier">Dossier</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#rates">Rates</a>
+        <a href="#booking">Reserve</a>
+        <a href="mailto:janehoe711@gmail.com">janehoe711@gmail.com</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 03. Navigation Header -->
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="#" class="brand-wrap">
+        <span class="brand-title">NATALIA</span>
+        <span class="brand-subtitle">MANHATTAN • NEW YORK CITY</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#dossier" class="nav-link">Dossier</a>
+        <a href="#lookbook" class="nav-link">Lookbook</a>
+        <a href="#rates" class="nav-link">Rates</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#booking" class="btn btn-rose" style="padding:0.62rem 1.35rem;font-size:0.76rem;">Reserve Now</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 04. HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-text-col">
+          <div class="badge-curated">
+            <span>Manhattan, New York City</span>
+            <span>•</span>
+            <span>100% Photos Accurate</span>
+          </div>
+
+          <h1 class="hero-title">
+            NATALIA
+            <em>Manhattan Allure &amp; Grace</em>
+          </h1>
+
+          <p class="hero-lead">
+            A radiant, naturally proportioned beauty based in the heart of Manhattan. Striking green eyes, straight shoulder-length bleached blonde hair, an athletic 5'3"–5'5" silhouette, and youthful natural 34–35 C curves tailored for discerning New York gentlemen.
+          </p>
+
+          <div class="hero-badges-strip">
+            <div class="spec-chip">
+              <span class="spec-chip-label">Location</span>
+              <span class="spec-chip-value">Manhattan, NYC</span>
+            </div>
+            <div class="spec-chip">
+              <span class="spec-chip-label">Physique</span>
+              <span class="spec-chip-value">Athletic • 5'3"–5'5"</span>
+            </div>
+            <div class="spec-chip">
+              <span class="spec-chip-label">Natural Bust</span>
+              <span class="spec-chip-value">34–35 C • Green Eyes</span>
+            </div>
+            <div class="spec-chip">
+              <span class="spec-chip-label">1 Hour Rate</span>
+              <span class="spec-chip-value">$1,000</span>
+            </div>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#booking" class="btn btn-rose">Reserve An Encounter</a>
+            <a href="#rates" class="btn btn-ghost-light">View Rates ($1,000/hr)</a>
+          </div>
+        </div>
+
+        <div class="hero-media-col">
+          <div class="hero-frame">
+            <img src="images/natalia-hero.jpg" alt="Natalia — Manhattan New York City VIP Companion" width="523" height="774" />
+            <div class="hero-frame-caption">
+              <div>
+                <div class="frame-title">Natalia</div>
+                <div class="frame-subtitle">Manhattan Private Sanctuary • Natural 34-35 C</div>
+              </div>
+              <span class="spec-chip-value" style="font-size:0.82rem;color:var(--rose-light);">NYC • Manhattan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. CONTINUOUS MARQUEE TICKER -->
+    <div class="ticker-wrap" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-item"><span>MANHATTAN NEW YORK CITY PRIVATE INCALL</span><span class="dot">•</span></div>
+        <div class="ticker-item"><span>5-STAR NYC HOTEL OUTCALLS</span><span class="dot">•</span></div>
+        <div class="ticker-item"><span>NATURAL 34-35 C • GREEN EYES • BLEACHED BLONDE</span><span class="dot">•</span></div>
+        <div class="ticker-item"><span>100% PHOTOS ACCURATE</span><span class="dot">•</span></div>
+        <div class="ticker-item"><span>1 HOUR ENGAGEMENT — $1,000</span><span class="dot">•</span></div>
+        <div class="ticker-item"><span>CONFIDENTIAL EXECUTIVE COMPANIONSHIP</span><span class="dot">•</span></div>
+        <!-- Cloned for seamless loop -->
+        <div class="ticker-item"><span>MANHATTAN NEW YORK CITY PRIVATE INCALL</span><span class="dot">•</span></div>
+        <div class="ticker-item"><span>5-STAR NYC HOTEL OUTCALLS</span><span class="dot">•</span></div>
+        <div class="ticker-item"><span>NATURAL 34-35 C • GREEN EYES • BLEACHED BLONDE</span><span class="dot">•</span></div>
+        <div class="ticker-item"><span>100% PHOTOS ACCURATE</span><span class="dot">•</span></div>
+        <div class="ticker-item"><span>1 HOUR ENGAGEMENT — $1,000</span><span class="dot">•</span></div>
+        <div class="ticker-item"><span>CONFIDENTIAL EXECUTIVE COMPANIONSHIP</span><span class="dot">•</span></div>
+      </div>
+    </div>
+
+    <!-- 06. ABOUT / MANHATTAN EXPERIENCE -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">The Manhattan Standard</span>
+          <h2 class="section-title">Effortless <em>Warmth &amp; Chemistry</em></h2>
+          <p class="section-desc">
+            From candlelit evenings in SoHo, Tribeca, and the Upper East Side to unhurried privacy in an upscale Manhattan residence.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative">
+            <p>
+              Natalia brings a rare balance of youthful energy, genuine warmth, and refined Manhattan poise. At 21–25 with captivating green eyes, straight shoulder-length bleached blonde hair, and an athletic, natural 34–35 C figure, she turns heads effortlessly without ever trying too hard.
+            </p>
+            <p>
+              Whether meeting at her serene Manhattan sanctuary or joining you at your five-star New York hotel suite, every moment is unhurried, attentive, and strictly confidential.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-card">
+                <h4 class="highlight-title">100% Natural Silhouette</h4>
+                <p class="highlight-text">Athletic build, youthful natural 34–35 C bust (no implants), and just a few tasteful tattoos.</p>
+              </div>
+              <div class="highlight-card">
+                <h4 class="highlight-title">Manhattan Convenience</h4>
+                <p class="highlight-text">Discreet private incall in Manhattan plus outcalls across Midtown, SoHo, Tribeca &amp; UES.</p>
+              </div>
+              <div class="highlight-card">
+                <h4 class="highlight-title">Verified Accuracy</h4>
+                <p class="highlight-text">Photos are 100% accurate and recent—what you admire here is who greets you at the door.</p>
+              </div>
+              <div class="highlight-card">
+                <h4 class="highlight-title">Discreet Concierge</h4>
+                <p class="highlight-text">Direct, private communication through Web3Forms or janehoe711@gmail.com.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-mosaic">
+            <div class="mosaic-img">
+              <img src="images/natalia-hero.jpg" alt="Natalia in Manhattan — White Lace Crop Top & Black Skirt" loading="lazy" />
+            </div>
+            <div class="mosaic-img">
+              <img src="images/natalia-coral.jpg" alt="Natalia — Coral Skirt & Cream Tube Top" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. VERIFIED APPEARANCE DOSSIER -->
+    <section class="section" id="dossier" style="background: rgba(15, 13, 22, 0.55);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Verified Profile</span>
+          <h2 class="section-title">Physical <em>Dossier</em></h2>
+          <p class="section-desc">
+            Every detail below is 100% accurate and verified for New York City introductions.
+          </p>
+        </div>
+
+        <div class="dossier-grid">
+          <div class="dossier-card">
+            <span class="dossier-label">Location</span>
+            <span class="dossier-value">New York City, Manhattan</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Build</span>
+            <span class="dossier-value">Athletic</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Ethnicity</span>
+            <span class="dossier-value">White</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Age</span>
+            <span class="dossier-value">21 – 25</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Height</span>
+            <span class="dossier-value">5'3" – 5'5"</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Eye Color</span>
+            <span class="dossier-value">Green</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Hair Color</span>
+            <span class="dossier-value">Bleached</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Hair Type</span>
+            <span class="dossier-value">Straight</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Hair Length</span>
+            <span class="dossier-value">Shoulder Length</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Breast Size</span>
+            <span class="dossier-value">34–35</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Breast Cup</span>
+            <span class="dossier-value">C Cup</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Breast Implants</span>
+            <span class="dossier-value">No (Natural)</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Breast Appearance</span>
+            <span class="dossier-value">Youthful</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Piercings</span>
+            <span class="dossier-value">None</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Grooming</span>
+            <span class="dossier-value">Shaved</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Tattoos</span>
+            <span class="dossier-value">A Few</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Transsexual</span>
+            <span class="dossier-value">No</span>
+          </div>
+
+          <div class="dossier-card">
+            <span class="dossier-label">Photo Accurate</span>
+            <span class="dossier-value">Photos Accurate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08. LOOKBOOK GALLERY -->
+    <section class="section" id="lookbook">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Verified Lookbook</span>
+          <h2 class="section-title">Manhattan <em>Portfolio</em></h2>
+          <p class="section-desc">
+            Click any portrait below to inspect it in the fullscreen interactive viewer. 100% photos accurate.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Plate 1 -->
+          <div class="gallery-card" tabindex="0">
+            <img src="images/natalia-hero.jpg" alt="Natalia — Manhattan Suite Portrait in White Lace & Black Skirt" loading="lazy" />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Manhattan Afternoon</span>
+              <span class="gallery-sub">White Lace &amp; Heels</span>
+            </div>
+          </div>
+
+          <!-- Plate 2 -->
+          <div class="gallery-card" tabindex="0">
+            <img src="images/natalia-coral.jpg" alt="Natalia — Coral Skirt & Cream Tube Top" loading="lazy" />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Golden Glow</span>
+              <span class="gallery-sub">Natural 34–35 C • Green Eyes</span>
+            </div>
+          </div>
+
+          <!-- Plate 3 -->
+          <div class="gallery-card" tabindex="0">
+            <img src="images/natalia-lounge.jpg" alt="Natalia — Evening Lounge Portrait" loading="lazy" />
+            <div class="gallery-overlay">
+              <span class="gallery-title">Private Lounge</span>
+              <span class="gallery-sub">Manhattan Sanctuary</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09. RATES & PACKAGES -->
+    <section class="section" id="rates" style="background: rgba(15, 13, 22, 0.55);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Manhattan, New York City</span>
+          <h2 class="section-title">Companionship <em>Rates</em></h2>
+          <p class="section-desc">
+            Select your preferred duration below to pre-fill the reservation form. Private Manhattan incall or 5-star NYC hotel outcall available.
+          </p>
+        </div>
+
+        <div class="rates-grid">
+          <!-- 1 Hour ($1,000) -->
+          <div class="rate-card featured">
+            <span class="featured-ribbon">Standard 1 Hour</span>
+            <h3 class="rate-duration">1 Hour Rendezvous</h3>
+            <div class="rate-price">$1,000</div>
+            <ul class="rate-features">
+              <li>Private Manhattan incall residence</li>
+              <li>5-star NYC hotel outcall (Midtown / SoHo / UES)</li>
+              <li>Unhurried, relaxed private time together</li>
+              <li>Complimentary refreshments</li>
+            </ul>
+            <a href="#booking" class="btn btn-rose btn-full select-rate-btn" data-rate="1 Hour ($1,000)">Select 1 Hour</a>
+          </div>
+
+          <!-- 2 Hours -->
+          <div class="rate-card">
+            <h3 class="rate-duration">2 Hours Together</h3>
+            <div class="rate-price">$2,000</div>
+            <ul class="rate-features">
+              <li>Extended unhurried intimacy &amp; connection</li>
+              <li>Manhattan incall or luxury hotel outcall</li>
+              <li>Time for conversation, drinks &amp; relaxation</li>
+              <li>Chilled wine or champagne included</li>
+            </ul>
+            <a href="#booking" class="btn btn-ghost-light btn-full select-rate-btn" data-rate="2 Hours ($2,000)">Select 2 Hours</a>
+          </div>
+
+          <!-- Dinner Date & Evening -->
+          <div class="rate-card">
+            <h3 class="rate-duration">Dinner Date &amp; Evening</h3>
+            <div class="rate-price">$5,000</div>
+            <ul class="rate-features">
+              <li>Up to 4 hours together in Manhattan</li>
+              <li>Fine dining in Tribeca, SoHo, or Midtown</li>
+              <li>Seamless transition to private evening</li>
+              <li>Elegant evening attire</li>
+            </ul>
+            <a href="#booking" class="btn btn-ghost-light btn-full select-rate-btn" data-rate="Dinner Date & Evening ($5,000)">Select Dinner Date</a>
+          </div>
+
+          <!-- 12 Hours Overnight -->
+          <div class="rate-card">
+            <h3 class="rate-duration">12 Hours Overnight</h3>
+            <div class="rate-price">$7,500</div>
+            <ul class="rate-features">
+              <li>Full 12-hour overnight NYC arrangement</li>
+              <li>Dinner, relaxed evening &amp; morning coffee</li>
+              <li>Private Manhattan suite or 5-star hotel</li>
+              <li>Complete privacy &amp; personal attention</li>
+            </ul>
+            <a href="#booking" class="btn btn-ghost-light btn-full select-rate-btn" data-rate="12 Hours Overnight ($7,500)">Select Overnight</a>
+          </div>
+
+          <!-- Fly Me To You (FMTY) -->
+          <div class="rate-card fmty-card">
+            <span class="featured-ribbon">Travel</span>
+            <h3 class="rate-duration">Fly Me To You (FMTY)</h3>
+            <div class="rate-price" style="font-size:1.7rem;line-height:1.25;">Direct Inquiry</div>
+            <ul class="rate-features">
+              <li>Domestic &amp; international travel arrangements</li>
+              <li>First-class airfare &amp; five-star suite logistics</li>
+              <li>Custom multi-day itineraries</li>
+              <li>Email janehoe711@gmail.com directly</li>
+            </ul>
+            <a href="mailto:janehoe711@gmail.com" class="btn btn-rose btn-full">Email Directly ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FAQ ACCORDION -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Details &amp; Etiquette</span>
+          <h2 class="section-title">Frequently Asked <em>Questions</em></h2>
+          <p class="section-desc">
+            Key information regarding Manhattan incalls, NYC hotel outcalls, screening, and reservations.
+          </p>
+        </div>
+
+        <div class="faq-wrap">
+          <details class="faq-item" open>
+            <summary>Where in New York City do you host incalls and outcalls?</summary>
+            <div class="faq-answer">
+              Incalls take place at a discreet, comfortable private residence in Manhattan, New York City. Outcalls are available to upscale five-star Manhattan hotels across Midtown, Upper East Side, SoHo, Tribeca, and Chelsea.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What screening is required for new introductions?</summary>
+            <div class="faq-answer">
+              For mutual privacy and safety, first-time gentlemen are asked to provide 1–2 verifiable companion references, a LinkedIn/corporate directory profile, or email discreet verification directly to <a href="mailto:janehoe711@gmail.com" style="color:var(--rose-light);text-decoration:underline;">janehoe711@gmail.com</a>.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are your photos accurate and unedited?</summary>
+            <div class="faq-answer">
+              Yes — 100% photos accurate. Natalia is 21–25, 5'3"–5'5" with an athletic build, green eyes, straight shoulder-length bleached blonde hair, natural 34–35 C bust (no implants), no piercings, and a few tattoos.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I submit a booking request?</summary>
+            <div class="faq-answer">
+              Simply complete the Web3Forms reservation form below or email <a href="mailto:janehoe711@gmail.com" style="color:var(--rose-light);text-decoration:underline;">janehoe711@gmail.com</a> directly with your preferred date, time, Manhattan location, and screening information.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CONFIDENTIAL RESERVATION FORM (WEB3FORMS) -->
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="booking-form-wrap">
+          <div class="section-header" style="margin-bottom: 1.75rem;">
+            <span class="section-eyebrow">Manhattan Concierge</span>
+            <h2 class="section-title">Confidential <em>Reservation</em></h2>
+            <p class="section-desc">
+              Complete all required fields below to submit your Manhattan inquiry via Web3Forms.
+            </p>
+          </div>
+
+          <div class="direct-concierge-note">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>
+              Direct Email: <a href="mailto:janehoe711@gmail.com">janehoe711@gmail.com</a>
+            </span>
+          </div>
+
+          <form id="main-booking-form" class="editorial-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <!-- Web3Forms Configuration -->
+            <input type="hidden" name="access_key" id="web3forms-access-key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+            <input type="hidden" name="subject" id="booking-form-subject" value="New Reservation Inquiry — Natalia (Manhattan, NYC)" />
+            <input type="hidden" name="from_name" value="Natalia Manhattan Concierge" />
+            <input type="hidden" name="recipient_email" value="janehoe711@gmail.com" />
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+
+            <!-- Group 01: Personal Information -->
+            <div class="form-group-header">
+              <span>01</span>
+              <h4>Personal Information</h4>
+            </div>
+
+            <div class="form-row cols-3">
+              <div class="field-wrap">
+                <label for="bf-first">First Name *</label>
+                <input type="text" id="bf-first" name="first_name" placeholder="First name*" required />
+              </div>
+              <div class="field-wrap">
+                <label for="bf-last">Last Name *</label>
+                <input type="text" id="bf-last" name="last_name" placeholder="Last name*" required />
+              </div>
+              <div class="field-wrap">
+                <label for="bf-email">Email Address *</label>
+                <input type="email" id="bf-email" name="email" placeholder="name@domain.com*" required />
+              </div>
+            </div>
+
+            <div class="form-row cols-2">
+              <div class="field-wrap">
+                <label for="bf-city">Home City / Neighborhood</label>
+                <input type="text" id="bf-city" name="home_city" placeholder="e.g. Manhattan, NY or Greenwich, CT" />
+              </div>
+              <div class="field-wrap">
+                <label for="bf-phone">Phone Number *</label>
+                <input type="tel" id="bf-phone" name="phone" placeholder="Mobile / Signal*" required />
+              </div>
+            </div>
+
+            <!-- Group 02: Appointment Details -->
+            <div class="form-group-header">
+              <span>02</span>
+              <h4>Appointment Details</h4>
+            </div>
+
+            <div class="form-row cols-2">
+              <div class="field-wrap">
+                <label for="bf-date">Preferred Date *</label>
+                <input type="date" id="bf-date" name="preferred_date" required />
+              </div>
+              <div class="field-wrap">
+                <label for="bf-time">Preferred Time *</label>
+                <input type="text" id="bf-time" name="preferred_time" placeholder="e.g. 7:00 PM*" required />
+              </div>
+            </div>
+
+            <div class="form-row cols-2">
+              <div class="field-wrap">
+                <label for="bf-duration">Time Together (Rate) *</label>
+                <select id="bf-duration" name="duration" required>
+                  <option value="">Select Rate / Duration</option>
+                  <option value="1 Hour ($1,000)">1 Hour ($1,000)</option>
+                  <option value="2 Hours ($2,000)">2 Hours ($2,000)</option>
+                  <option value="Dinner Date & Evening ($5,000)">Dinner Date &amp; Evening ($5,000)</option>
+                  <option value="12 Hours Overnight ($7,500)">12 Hours Overnight ($7,500)</option>
+                  <option value="Fly Me To You (FMTY)">Fly Me To You (FMTY — Custom Inquiry)</option>
+                </select>
+              </div>
+              <div class="field-wrap">
+                <label for="bf-location-type">Meeting Type (NYC) *</label>
+                <select id="bf-location-type" name="location_type" required>
+                  <option value="">Select Incall / Outcall</option>
+                  <option value="Incall — Manhattan, New York City">Incall — Manhattan, New York City</option>
+                  <option value="Outcall — Midtown / Upper East Side Hotel">Outcall — Midtown / Upper East Side Hotel</option>
+                  <option value="Outcall — SoHo / Tribeca / Downtown Hotel">Outcall — SoHo / Tribeca / Downtown Hotel</option>
+                  <option value="Fly Me To You (FMTY)">Fly Me To You (FMTY)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row cols-2">
+              <div class="field-wrap">
+                <label for="bf-meet-city">Hotel / Specific Manhattan Area</label>
+                <input type="text" id="bf-meet-city" name="meet_location" placeholder="e.g. The Plaza, Aman New York, or Incall" />
+              </div>
+              <div class="field-wrap">
+                <label for="bf-payment-method">Payment Method *</label>
+                <select id="bf-payment-method" name="payment_method" required>
+                  <option value="">Select Payment Method</option>
+                  <option value="Bank Transfer / Zelle / Wire">Bank Transfer (Zelle / Wire)</option>
+                  <option value="Chime">Chime</option>
+                  <option value="Crypto (BTC / USDT)">Crypto (BTC / USDT)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row cols-1">
+              <div class="field-wrap">
+                <label for="bf-comments">Notes &amp; Special Requests</label>
+                <textarea id="bf-comments" name="comments" rows="3" placeholder="Preferred attire, dining details, or personal notes..."></textarea>
+              </div>
+            </div>
+
+            <!-- Group 03: Screening Verification -->
+            <div class="form-group-header">
+              <span>03</span>
+              <h4>Screening Verification</h4>
+            </div>
+
+            <div class="screening-radio-grid">
+              <label class="screening-option active">
+                <input type="radio" name="screening_method" value="Companion References" checked />
+                <span class="screening-title">Companion References</span>
+                <span class="screening-desc">Provide 1–2 verifiable companion references.</span>
+              </label>
+
+              <label class="screening-option">
+                <input type="radio" name="screening_method" value="Photo ID / LinkedIn" />
+                <span class="screening-title">Photo ID / LinkedIn</span>
+                <span class="screening-desc">Discreet email of government ID or LinkedIn to janehoe711@gmail.com.</span>
+              </label>
+
+              <label class="screening-option">
+                <input type="radio" name="screening_method" value="Past Meeting" />
+                <span class="screening-title">Returning Guest</span>
+                <span class="screening-desc">We have met previously.</span>
+              </label>
+
+              <label class="screening-option">
+                <input type="radio" name="screening_method" value="Other Verification" />
+                <span class="screening-title">Other Verification</span>
+                <span class="screening-desc">Alternative professional verification.</span>
+              </label>
+            </div>
+
+            <!-- Conditional Screening Panels -->
+            <div id="cond-refs" class="conditional-panel active">
+              <div class="form-row cols-2">
+                <div class="field-wrap">
+                  <label for="ref1-name">Reference 1: Companion Name</label>
+                  <input type="text" id="ref1-name" name="ref1_name" placeholder="Companion name &amp; website" />
+                </div>
+                <div class="field-wrap">
+                  <label for="ref1-email">Reference 1: Contact Email</label>
+                  <input type="text" id="ref1-email" name="ref1_contact" placeholder="Companion contact email" />
+                </div>
+              </div>
+              <div class="form-row cols-2">
+                <div class="field-wrap">
+                  <label for="ref2-name">Reference 2: Companion Name</label>
+                  <input type="text" id="ref2-name" name="ref2_name" placeholder="Companion name &amp; website" />
+                </div>
+                <div class="field-wrap">
+                  <label for="ref2-email">Reference 2: Contact Email</label>
+                  <input type="text" id="ref2-email" name="ref2_contact" placeholder="Companion contact email" />
+                </div>
+              </div>
+            </div>
+
+            <div id="cond-ids" class="conditional-panel">
+              <p style="font-size:0.86rem; color:var(--text-secondary);">
+                Please email a discreet photo of your government ID or corporate LinkedIn profile directly to <a href="mailto:janehoe711@gmail.com" style="color:var(--rose-light);text-decoration:underline;">janehoe711@gmail.com</a> referencing your reservation name.
+              </p>
+            </div>
+
+            <div id="cond-past" class="conditional-panel">
+              <div class="field-wrap">
+                <label for="past-meeting">Past Meeting Details</label>
+                <input type="text" id="past-meeting" name="past_meeting" placeholder="When &amp; where we previously met in NYC" />
+              </div>
+            </div>
+
+            <div id="cond-other" class="conditional-panel">
+              <div class="field-wrap">
+                <label for="other-screen">Other Screening Information</label>
+                <input type="text" id="other-screen" name="other_screening" placeholder="Alternative professional verification details" />
+              </div>
+            </div>
+
+            <div class="form-submit-row" style="margin-top: 1.5rem;">
+              <button type="submit" id="booking-submit-btn" class="btn btn-rose btn-full">Submit Confidential Reservation</button>
+            </div>
+            <div id="booking-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <!-- Direct VIP Concierge Card -->
+          <div class="direct-vip-card">
+            <span class="vip-label">DIRECT MANHATTAN CONCIERGE</span>
+            <h4>Prefer Direct Email?</h4>
+            <p>
+              For urgent Manhattan inquiries, bespoke FMTY travel coordination, or verification attachments:
+            </p>
+            <a href="mailto:janehoe711@gmail.com" class="vip-email-link">janehoe711@gmail.com ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand">
+        <span class="footer-logo">NATALIA</span>
+        <span class="footer-tagline">MANHATTAN • NEW YORK CITY • WORLDWIDE FMTY</span>
+        <a href="mailto:janehoe711@gmail.com" class="footer-email">janehoe711@gmail.com</a>
+      </div>
+      <p class="footer-disclaimer">
+        This private portfolio is intended strictly for consenting adults (18+). Any arrangement pertains exclusively to companionship and time together in compliance with all applicable laws.
+      </p>
+      <p class="footer-copy">
+        &copy; 2026 Natalia. All Rights Reserved. Manhattan, New York City.
+      </p>
+    </div>
+  </footer>
+
+  <!-- 13. FULLSCREEN LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image Lightbox" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous Image">&#8592;</button>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="Natalia Portfolio Image" />
+      <div class="lightbox-caption-bar">
+        <span id="lightbox-caption"></span>
+        <span id="lightbox-counter"></span>
+      </div>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next Image">&#8594;</button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js?v=1.0" defer></script>
+</body>
+</html>
