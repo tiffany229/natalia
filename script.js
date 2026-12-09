@@ -386,7 +386,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let errorDetail = '';
 
     if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
-      errorDetail = 'Web3Forms access key is not configured yet. Please add your Web3Forms key for janehoe711@gmail.com in .env.local or index.html, or email janehoe711@gmail.com directly.';
+      errorDetail = 'Web3Forms access key is not configured yet. Please add your Web3Forms key for janehoe711@proton.me in .env.local or index.html, or email janehoe711@proton.me directly.';
     } else {
       try {
         const response = await fetch(form.action, {
@@ -401,10 +401,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (response.ok && data.success) {
           delivered = true;
         } else {
-          errorDetail = data.message || 'Unable to submit right now. Please email janehoe711@gmail.com directly.';
+          errorDetail = data.message || 'Unable to submit right now. Please email janehoe711@proton.me directly.';
         }
       } catch {
-        errorDetail = 'Network error while transmitting reservation. Please email janehoe711@gmail.com directly.';
+        errorDetail = 'Network error while transmitting reservation. Please email janehoe711@proton.me directly.';
       }
     }
 
@@ -444,10 +444,10 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="status-check-circle">✓</div>
         <div class="status-header-row">Confidential Reservation Transmitted!</div>
         <p class="status-desc-text">
-          Thank you, <strong>${guestName}</strong>. Your inquiry for <strong>${chosenRate}</strong> (${chosenType}) has been sent to <a href="mailto:janehoe711@gmail.com" style="color:var(--rose-light);text-decoration:underline;">janehoe711@gmail.com</a>.
+          Thank you, <strong>${guestName}</strong>. Your inquiry for <strong>${chosenRate}</strong> (${chosenType}) has been sent to <a href="mailto:janehoe711@proton.me" style="color:var(--rose-light);text-decoration:underline;">janehoe711@proton.me</a>.
         </p>
         <div class="status-footer-note">
-          Direct Concierge: <a href="mailto:janehoe711@gmail.com" style="color:var(--rose-light);">janehoe711@gmail.com</a> • Manhattan, New York City
+          Direct Concierge: <a href="mailto:janehoe711@proton.me" style="color:var(--rose-light);">janehoe711@proton.me</a> • Manhattan, New York City
         </div>
       </div>
     `;
