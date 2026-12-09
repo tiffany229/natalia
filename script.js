@@ -218,6 +218,23 @@ document.addEventListener('DOMContentLoaded', () => {
   const status = document.getElementById('booking-status');
   if (!form || !status) return;
 
+  function getTodayLocalISO() {
+    const now = new Date();
+    const y = now.getFullYear();
+    const m = String(now.getMonth() + 1).padStart(2, '0');
+    const d = String(now.getDate()).padStart(2, '0');
+    return `${y}-${m}-${d}`;
+  }
+
+  const dateInput = document.getElementById('bf-date');
+  if (dateInput) {
+    const syncMinDate = () => {
+      dateInput.min = getTodayLocalISO();
+    };
+    syncMinDate();
+    dateInput.addEventListener('focus', syncMinDate);
+  }
+
   // Sync Web3Forms Access Key from .env.local if present locally
   fetch('.env.local')
     .then((res) => (res.ok ? res.text() : ''))
@@ -262,8 +279,14 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       id: 'bf-date',
       label: 'Preferred Date',
-      validate: (val) => val.trim().length > 0,
-      errorMessage: 'Please select a preferred date.'
+      validate: (val) => {
+        const trimmed = val.trim();
+        return trimmed.length > 0 && trimmed >= getTodayLocalISO();
+      },
+      errorMessage: (val) =>
+        val.trim().length === 0
+          ? 'Please select a preferred date.'
+          : 'Preferred date cannot be in the past.'
     },
     {
       id: 'bf-time',
@@ -276,12 +299,6 @@ document.addEventListener('DOMContentLoaded', () => {
       label: 'Time Together (Rate)',
       validate: (val) => val.trim().length > 0,
       errorMessage: 'Please select a rate / duration.'
-    },
-    {
-      id: 'bf-location-type',
-      label: 'Meeting Type',
-      validate: (val) => val.trim().length > 0,
-      errorMessage: 'Please select Incall, Outcall, or FMTY.'
     },
     {
       id: 'bf-payment-method',
@@ -429,7 +446,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const guestName = escapeHTML((payload.first_name || 'Guest').trim());
     const chosenRate = escapeHTML((payload.duration || 'Private Appointment').trim());
-    const chosenType = escapeHTML((payload.location_type || 'Manhattan, NYC').trim());
 
     if (submitBtn) {
       submitBtn.disabled = true;
@@ -444,7 +460,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="status-check-circle">✓</div>
         <div class="status-header-row">Confidential Reservation Transmitted!</div>
         <p class="status-desc-text">
-          Thank you, <strong>${guestName}</strong>. Your inquiry for <strong>${chosenRate}</strong> (${chosenType}) has been sent to <a href="mailto:janehoe711@proton.me" style="color:var(--rose-light);text-decoration:underline;">janehoe711@proton.me</a>.
+          Thank you, <strong>${guestName}</strong>. Your inquiry for <strong>${chosenRate}</strong> has been sent to <a href="mailto:janehoe711@proton.me" style="color:var(--rose-light);text-decoration:underline;">janehoe711@proton.me</a>.
         </p>
         <div class="status-footer-note">
           Direct Concierge: <a href="mailto:janehoe711@proton.me" style="color:var(--rose-light);">janehoe711@proton.me</a> • Manhattan, New York City
