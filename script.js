@@ -242,8 +242,14 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!text) return;
       const match = text.match(/WEB3FORMS_ACCESS_KEY=([^\r\n]+)/);
       if (match && match[1]) {
-        const keyInput = form.querySelector('input[name="access_key"]');
-        if (keyInput) keyInput.value = match[1].trim();
+        const keyVal = match[1].trim();
+        if (keyVal && keyVal !== 'your_web3forms_access_key_here' && keyVal !== 'YOUR_WEB3FORMS_ACCESS_KEY') {
+          const keyInput = form.querySelector('input[name="access_key"]');
+          if (keyInput) {
+            keyInput.value = keyVal;
+            keyInput.defaultValue = keyVal;
+          }
+        }
       }
     })
     .catch(() => {});
